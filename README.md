@@ -20,8 +20,21 @@ the two most recent releases of Go.
 
 ## Installation
 
-Install the `mockgen` tool.
+## Go 1.24 or later
 
+You can manage `mockgen` as a project tool using `go get -tool`:
+
+```bash
+go get -tool go.uber.org/mock/mockgen
+```
+
+To ensure it was installed correctly, use:
+
+```bash
+go tool mockgen -version
+```
+
+For earlier Go versions, install the mockgen tool using:
 ```
 go install go.uber.org/mock/mockgen@latest
 ```
